@@ -10,9 +10,9 @@ export default function Home() {
     const name = username.trim() === " " ? "Anonymous" : username.trim();
     const meetId = process.env.NEXT_PUBLIC_CALL_ID;
 
-    router.push(`/meet/${meetId}?name=${encodeURIComponent(name)}`);
+    router.push(`/meeting/${meetId}?name=${encodeURIComponent(name)}`);
 
-  }
+  };
   
 
   return (
